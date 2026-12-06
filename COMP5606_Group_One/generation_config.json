@@ -1,0 +1,13 @@
+{
+    "llm_model": "llama3.2:3b",
+    "ollama_url": "http://localhost:11434",
+    "temperature": 0.0,
+    "seed": 5606,
+    "num_ctx": 4096,
+    "num_predict": 300,
+    "top_k_passages": 3,
+    "prompt_version": "grounded_v2",
+    "min_dense_score": 0.25,
+    "followup_rewrite": "concat",
+    "history_turns": 1
+}
