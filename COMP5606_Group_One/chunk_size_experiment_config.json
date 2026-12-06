@@ -1,0 +1,12 @@
+{
+    "chunk_sizes": [
+        80,
+        120,
+        160
+    ],
+    "overlap": 20,
+    "k": 3,
+    "retrieval_method": "Hybrid RRF",
+    "candidate_k": 20,
+    "rrf_constant": 60
+}
