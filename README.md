@@ -70,9 +70,10 @@ The system consists of the following main components:
 ## 4. Repository Structure
 
 ```text
+README.md
 COMP5606-Project---Group-One/
 │
-├── README.md
+|
 ├── requirements.txt
 ├── .gitignore
 ├── COMP5606_M2_Group_One.ipynb
