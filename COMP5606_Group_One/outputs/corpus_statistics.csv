@@ -1,0 +1,5 @@
+source_id,total_chunks,min_words,max_words,avg_words,total_chunk_words,cleaned_words
+S1,39,32,160,156.72,6112,5352
+S2,21,156,160,159.81,3356,2956
+S3,65,123,160,159.43,10363,9083
+S4,35,21,160,156.03,5461,4781
